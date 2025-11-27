@@ -1,0 +1,354 @@
+ //Write a program to print 1 to 10 numbers using while loop 
+ #include <stdio.h>
+void main() {
+    int a=10;
+    int i=1;
+    while(i<=9){
+        printf("%d ",i);
+                  i++;
+    }
+      printf("%d",i);
+}
+   
+
+   //Write a program to print 1-n numbers using while loop
+ #include <stdio.h>
+void main() {
+    int n;
+    scanf("%d",&n);
+    int i=1;
+    while(i<=(n-1)){
+        printf("%d",i);
+                  i++;
+                     }
+                   
+  
+}
+ 1. C Program: First 10 Natural Numbers (for loop)
+#include <stdio.h>
+
+int main() {
+    printf("First 10 natural numbers:\n");
+
+    //Write a program to print numbers b/w lower limit and upper limit using while loop
+ #include <stdio.h>
+void main() {
+    int lower,upper;
+    scanf("%d%d",&lower,&upper);
+    for (int i = 1; i <= 10; i++) {
+        printf("%d ", i);
+    }
+
+    while(lower<upper){
+        printf("%d ",lower);
+                  lower++;
+                     }
+                   printf("%d",lower);
+  
+    return 0;
+}
+
+
+       //Write a program to print numbers b/w lower limit and upper limit using while loop
+ #include <stdio.h>
+void main() {
+    int lower,upper;
+    scanf("%d%d",&lower,&upper);
+  if(lower<upper){
+    while(lower<upper){
+        printf("%d ",lower);
+                  lower++;
+                     }
+                   printf("%d",lower);
+  }
+  else{
+      printf("Invalid number");
+}
+}
+✅ 2. C Program: Sum of Digits (while loop)
+
+#include <stdio.h>
+
+int main() {
+    int num, sum = 0;
+
+    //Write a program to print even numbers b/w lower limit and upper limit using while loop
+ #include <stdio.h>
+void main() {
+    int lower,upper;
+    scanf("%d%d",&lower,&upper);
+  if(lower<upper){
+    while(lower<upper){
+         if(lower%2==0){
+        printf("%d ",lower);
+         }
+                  lower++;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    while (num != 0) {
+        sum += num % 10;
+        num /= 10;
+    }
+                   printf("%d",lower);
+  }
+  else{
+      printf("Invalid number");
+
+    printf("Sum of digits = %d\n", sum);
+
+    return 0;
+}
+
+
+✅ 3. C Program: Multiplication Table (do-while loop)
+
+#include <stdio.h>
+
+int main() {
+    int n, i = 1;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    do {
+        printf("%d x %d = %d\n", n, i, n * i);
+        i++;
+    } while (i <= 10);
+
+    return 0;
+}
+
+        //Write a program to print odd numbers b/w lower limit and upper limit using while loop
+ #include <stdio.h>
+void main() {
+    int lower,upper;
+    scanf("%d%d",&lower,&upper);
+  if(lower<upper){
+    while(lower<upper){
+         if(lower%2!=0){
+        printf("%d ",lower);
+         }
+                  lower++;
+
+✅ 4. C Program: Prime Number Check (loop)
+
+#include <stdio.h>
+
+int main() {
+    int num, isPrime = 1;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    if (num <= 1) {
+        isPrime = 0;
+    } else {
+        for (int i = 2; i * i <= num; i++) {
+            if (num % i == 0) {
+                isPrime = 0;
+                break;
+            }
+        }
+    }
+                //   printf("%d",lower);
+  }
+  else{
+      printf("Invalid number");
+}
+
+    if (isPrime)
+        printf("%d is a Prime Number\n", num);
+    else
+        printf("%d is NOT a Prime Number\n", num);
+
+    return 0;
+}
+
+     //Write a program to print sum numbers b/w lower limit and upper limit using while loop
+ #include <stdio.h>
+void main() {
+    int lower,upper;
+    int s=0;
+    scanf("%d%d",&lower,&upper);
+  if(lower<upper){
+    while(lower<=upper){
+        s=s+lower;
+              lower++;
+        //printf("%d ",s);
+         }
+            printf("%d",s);
+
+✅ 5. C Program: Reverse a Number (while loop)
+
+#include <stdio.h>
+
+int main() {
+    int num, rev = 0;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    while (num != 0) {
+        rev = rev * 10 + num % 10;
+        num /= 10;
+    }
+              
+  
+  else{
+      printf("Invalid number");
+}
+}
+
+   //Write a program to print individual digits a of a given number
+ #include <stdio.h>
+void main() {
+    int n,r;
+    scanf("%d",&n);
+
+    while(n>0){
+     r=n%10;
+   
+       printf("%d",r);
+        n=n/10;
+}
+}
+    printf("Reversed number = %d\n", rev);
+
+   //Write a program to print  1 to 10 numbers using do-while
+ #include <stdio.h>
+void main() {
+    int n=10;
+   int i=1;
+         do{
+             printf("%d ",i);
+             i++;
+         }while(n>=i);                    
+         return 0;
+}
+
+
+
+
+
+
+﻿//print big number in given two numbers
+#include <stdio.h>
+int main() {
+    int a, b;
+
+    printf("Enter two numbers: ");
+    scanf("%d%d", &a,&b);
+
+    if (a > b) {
+        printf("%d is the biggest number.\n", a);
+    } else if (b > a) {
+        printf("%d is the biggest number.\n", b);
+    } else {
+        printf("Both numbers are equal.\n");
+    }
+
+    return 0;
+}
+
+//Divisible by 5 in arrays
+#include <stdio.h>
+
+int main() {
+    int n, i;
+
+    printf("Enter the number of elements: ");
+    scanf("%d", &n);
+
+    int arr[n];
+
+    printf("Enter %d elements:\n", n);
+    for (i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+    }
+
+    printf("Numbers divisible by 5 are:\n");
+    for (i = 0; i < n; i++) {
+        if (arr[i] % 5 == 0) {
+            printf("%d ", arr[i]);
+        }
+    }
+//Find maximum element in array
+#include <stdio.h>
+
+int main() {
+    int n, i;
+    
+    printf("Enter the number of elements: ");
+    scanf("%d", &n);
+
+    int arr[n];
+
+    printf("Enter %d elements:\n", n);
+    for (i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+    }
+
+    int max = arr[0];  // assume first element is max
+
+    for (i = 1; i < n; i++) {
+        if (arr[i] > max) {
+            max = arr[i];
+        }
+    }
+
+    printf("Maximum number = %d\n", max);
+
+    return 0;
+}
+//Find minimum element in array
+#include <stdio.h>
+
+int main() {
+    int n, i;
+
+    printf("Enter the number of elements: ");
+    scanf("%d", &n);
+
+    int arr[n];
+
+    printf("Enter %d elements:\n", n);
+    for (i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+    }
+
+    int min = arr[0]; // assume first element is minimum
+
+    for (i = 1; i < n; i++) {
+        if (arr[i] < min) {
+            min = arr[i];
+        }
+    }
+
+    printf("Minimum number = %d\n", min);
+
+    return 0;
+}
+
+
+
+
+#include <stdio.h>
+void main() {
+    void printDigits(int n);
+      int n;
+       printf("Enter a number: ");
+        scanf("%d", &n);
+          printDigits(n);
+    
+}
+
+void printDigits(int n) {
+    int rev = 0, r;
+    while (n > 0) {
+        r = n % 10;
+        rev = rev * 10 + r;
+        n = n / 10;
+    }
+      printf("%d ",rev);
+}                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
